@@ -31,6 +31,5 @@ build/
 
 ### VS Code ###
 .vscode/
-.mvn/
 src/test/
 /uploads/
